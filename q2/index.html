@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 4a Q2 — Smart Number Validator</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; background: #eef3f8; color: #16263a; margin: 0; padding: 40px 16px; }
+    main { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 18px rgba(16,42,67,.10); }
+    h1 { font-size: 1.35rem; margin: 0 0 6px; color: #0c2c44; }
+    .hint { color: #57708a; font-size: .92rem; margin: 0 0 20px; }
+    label { display: block; font-weight: 700; margin-bottom: 6px; color: #123f5c; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; }
+    input { font: inherit; flex: 1 1 220px; padding: 10px 12px; border: 1px solid #b8c9d8; border-radius: 8px; }
+    input:focus { outline: 2px solid #8ee9ff; border-color: #0a7f97; }
+    button { font: inherit; font-weight: 700; background: #0a7f97; color: #fff; border: 0; border-radius: 8px; padding: 10px 22px; cursor: pointer; }
+    button:hover, button:focus-visible { background: #086579; outline: 2px solid #8ee9ff; outline-offset: 2px; }
+    #result { margin: 18px 0 0; min-height: 46px; padding: 11px 14px; border-radius: 8px; background: #f3f8fc; border: 1px solid #cfe0ec; font-weight: 700; color: #123f5c; }
+    #result:empty { display: none; }
+    .cases { margin-top: 16px; color: #57708a; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Smart Number Validator</h1>
+    <p class="hint">Lab 4a · Question 2 — enter a number and click <b>Check</b>. The result is announced in a polite live region.</p>
+    <label for="userInput">Enter a number:</label>
+    <div class="controls">
+      <input type="text" id="userInput" placeholder="Enter a number" autocomplete="off">
+      <button id="checkBtn" type="button">Check</button>
+    </div>
+    <p id="result" role="status" aria-live="polite"></p>
+    <p class="cases">Try: 5 · 10 · 15 · 10.5 · abc · empty input</p>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>

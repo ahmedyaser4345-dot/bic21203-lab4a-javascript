@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 4a Q1 — Interactive Text Changer</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; background: #eef3f8; color: #16263a; margin: 0; padding: 40px 16px; }
+    main { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 18px rgba(16,42,67,.10); }
+    h1 { font-size: 1.35rem; margin: 0 0 6px; color: #0c2c44; }
+    .hint { color: #57708a; font-size: .92rem; margin: 0 0 18px; }
+    #myElement { background: #f3f8fc; border: 1px solid #cfe0ec; border-left: 4px solid #0a8fb0; border-radius: 8px; padding: 16px 18px; margin: 0 0 18px; min-height: 62px; display: flex; align-items: center; }
+    #message { margin: 0; font-size: 1.12rem; font-weight: 600; color: #123f5c; }
+    button { font: inherit; font-weight: 700; background: #0a7f97; color: #fff; border: 0; border-radius: 8px; padding: 10px 20px; cursor: pointer; }
+    button:hover, button:focus-visible { background: #086579; outline: 2px solid #8ee9ff; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Interactive Text Changer</h1>
+    <p class="hint">Lab 4a · Question 1 — click the button to update the paragraph using <code>textContent</code>.</p>
+    <div id="myElement">
+      <p id="message">Welcome to my website!</p>
+    </div>
+    <button id="changeBtn" type="button">Change Message</button>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>

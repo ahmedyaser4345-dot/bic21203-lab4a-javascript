@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 4a Q3 — Dynamic Number Generator</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; background: #eef3f8; color: #16263a; margin: 0; padding: 40px 16px; }
+    main { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 18px rgba(16,42,67,.10); }
+    h1 { font-size: 1.35rem; margin: 0 0 6px; color: #0c2c44; }
+    .hint { color: #57708a; font-size: .92rem; margin: 0 0 18px; }
+    button { font: inherit; font-weight: 700; background: #0a7f97; color: #fff; border: 0; border-radius: 8px; padding: 10px 22px; cursor: pointer; }
+    button:hover, button:focus-visible { background: #086579; outline: 2px solid #8ee9ff; outline-offset: 2px; }
+    ol { margin: 18px 0 0; padding-left: 28px; }
+    ol li { padding: 7px 10px; margin: 5px 0; background: #f3f8fc; border: 1px solid #cfe0ec; border-radius: 6px; font-weight: 600; color: #123f5c; }
+    ol:empty::after { content: "No items yet — click Generate."; display: block; padding: 10px 0; color: #6b8296; font-weight: 400; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Dynamic Number Generator</h1>
+    <p class="hint">Lab 4a · Question 3 — generate a numbered list of five items. Clicking again replaces the previous list.</p>
+    <button id="generateBtn" type="button">Generate</button>
+    <ol id="numberList" aria-label="Generated numbers"></ol>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
